@@ -1,25 +1,25 @@
 /* VOICE   occasion: a personal portfolio, hushed and confident, like a luxury editorial feature
    IDEA    an independent intellectual journal: chapters, folios, figure captions, pull quotes
    PICTURE exploded layers: the portrait split into offset plates; each project drawn from its own numbers
-   COLOUR  warm ivory ground, deep plum ink and headlines, olive markers; night = plum-black with ivory
+   COLOUR  deep plum ground, ivory ink and headlines, light olive markers; night = plum-black with ivory
    TYPE    Cormorant Garamond display + Manrope text + DM Mono metadata
    LAYOUT  laptop: name across the left, portrait plates on the right, labels floating between;
            phone: name, portrait, labels, intro, then single-column chapters */
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#F5F1E8, #1A1218);
-  --bg2: light-dark(#E8E0D3, #241A22);
-  --ink: light-dark(#252522, #EDE6DA);
-  --soft: light-dark(#4A4540, #C9BFB3);
-  --plum: light-dark(#43243F, #EBD9E4);
-  --plum2: light-dark(#704B68, #C7A5BC);
-  --olive: light-dark(#747B4C, #A3AB72);
-  --oliveD: light-dark(#454B32, #BFC696);
-  --rule: light-dark(rgba(67, 36, 63, .18), rgba(235, 217, 228, .16));
-  --plate: light-dark(#43243F, #3A2636);
+  --bg: light-dark(#43243F, #1A1218);
+  --bg2: light-dark(#5A3554, #241A22);
+  --ink: light-dark(#F5F1E8, #EDE6DA);
+  --soft: light-dark(#DCD2C5, #C9BFB3);
+  --plum: light-dark(#F5F1E8, #EBD9E4);
+  --plum2: light-dark(#E2C8D9, #C7A5BC);
+  --olive: light-dark(#B3BB7E, #A3AB72);
+  --oliveD: light-dark(#CDD3A3, #BFC696);
+  --rule: light-dark(rgba(245, 241, 232, .22), rgba(235, 217, 228, .16));
+  --plate: light-dark(#2E1A2B, #3A2636);
   --onplate: #F5F1E8;
-  --shadow: light-dark(rgba(37, 37, 34, .16), rgba(0, 0, 0, .45));
+  --shadow: light-dark(rgba(0, 0, 0, .4), rgba(0, 0, 0, .45));
   --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
   --sans: "Manrope", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
