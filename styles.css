@@ -8,15 +8,15 @@
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#4A5033, #1A1218);
-  --bg2: light-dark(#5A6140, #241A22);
+  --bg: light-dark(#5B6239, #3A3F28);
+  --bg2: light-dark(#6A7146, #464C31);
   --ink: light-dark(#F5F1E8, #EDE6DA);
   --soft: light-dark(#E2DDCB, #C9BFB3);
-  --plum: light-dark(#F5F1E8, #EBD9E4);
+  --plum: light-dark(#F5F1E8, #F5F1E8);
   --plum2: light-dark(#E6CCDD, #C7A5BC);
-  --olive: light-dark(#8A5A80, #A3AB72);
-  --oliveD: light-dark(#E6CCDD, #BFC696);
-  --rule: light-dark(rgba(245, 241, 232, .22), rgba(235, 217, 228, .16));
+  --olive: light-dark(#8A5A80, #9A6A90);
+  --oliveD: light-dark(#E6CCDD, #E6CCDD);
+  --rule: light-dark(rgba(245, 241, 232, .22), rgba(245, 241, 232, .18));
   --plate: light-dark(#43243F, #3A2636);
   --onplate: #F5F1E8;
   --shadow: light-dark(rgba(0, 0, 0, .4), rgba(0, 0, 0, .45));
