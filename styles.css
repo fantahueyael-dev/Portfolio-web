@@ -1,23 +1,23 @@
 /* VOICE   occasion: a personal portfolio, hushed and confident, like a luxury editorial feature
    IDEA    an independent intellectual journal: chapters, folios, figure captions, pull quotes
    PICTURE exploded layers: the portrait split into offset plates; each project drawn from its own numbers
-   COLOUR  deep plum ground, ivory ink and headlines, light olive markers; night = plum-black with ivory
+   COLOUR  deep olive ground, ivory ink and headlines, plum markers and plum feature sections; night = plum-black with ivory
    TYPE    Cormorant Garamond display + Manrope text + DM Mono metadata
    LAYOUT  laptop: name across the left, portrait plates on the right, labels floating between;
            phone: name, portrait, labels, intro, then single-column chapters */
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#43243F, #1A1218);
-  --bg2: light-dark(#5A3554, #241A22);
+  --bg: light-dark(#4A5033, #1A1218);
+  --bg2: light-dark(#5A6140, #241A22);
   --ink: light-dark(#F5F1E8, #EDE6DA);
-  --soft: light-dark(#DCD2C5, #C9BFB3);
+  --soft: light-dark(#E2DDCB, #C9BFB3);
   --plum: light-dark(#F5F1E8, #EBD9E4);
-  --plum2: light-dark(#E2C8D9, #C7A5BC);
-  --olive: light-dark(#B3BB7E, #A3AB72);
-  --oliveD: light-dark(#CDD3A3, #BFC696);
+  --plum2: light-dark(#E6CCDD, #C7A5BC);
+  --olive: light-dark(#8A5A80, #A3AB72);
+  --oliveD: light-dark(#E6CCDD, #BFC696);
   --rule: light-dark(rgba(245, 241, 232, .22), rgba(235, 217, 228, .16));
-  --plate: light-dark(#2E1A2B, #3A2636);
+  --plate: light-dark(#43243F, #3A2636);
   --onplate: #F5F1E8;
   --shadow: light-dark(rgba(0, 0, 0, .4), rgba(0, 0, 0, .45));
   --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
